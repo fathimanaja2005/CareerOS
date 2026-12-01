@@ -4,7 +4,11 @@
 
 **🔗 Live:** https://career-os-nu-kohl.vercel.app/
 
-[demo video]
+
+
+https://github.com/user-attachments/assets/f80f7f36-2e9c-4f81-83f0-2100f2934c6c
+
+
 
 ### What it does
 
@@ -13,13 +17,17 @@
 - **Job match:** fit score, matched/missing skills, gaps to close
 - **Interview coach · Roadmap · Shortlister · Tailor:** practice, a 4-week plan, real job search, tailored resume + cover letter
 - **Progress:** score history, application tracker, auto-written LinkedIn post
+- **Email results:** an n8n workflow emails your top fixes and logs scores to a sheet for progress tracking
 
+  
 ### Why it's built this way
 
 - **Scores computed in code, not by the LLM**, so they're explainable and stable
 - **Every model reply validated with Zod**, retried once on bad output
 - **Consistency-tested:** same profile 3× → 1–7 point spread
 - **Pluggable agents:** a new tool = one new folder
+- **Automation with n8n:** email delivery and score logging run as a separate workflow, so the app stays stateless
+
 
 ---
 
@@ -30,6 +38,8 @@
 - Zod for validating the model's JSON
 - Google Gemini API (`gemini-3.5-flash-lite`) via plain `fetch` — no SDK, one config constant to swap providers
 - Deployable on Vercel's free tier (single API route, no database)
+- n8n (email + score-logging workflow)
+
 
 ## Project structure
 
