@@ -1,20 +1,25 @@
 # CareerOS
 
-An AI-scored profile review for new graduates. Paste your resume and LinkedIn text, name the
-role you're targeting, and get:
+**An AI placement copilot for fresh graduates.** Paste your resume, pick a target role, and get a readiness score, prioritised fixes and a week-by-week plan.
 
-- A **resume score** and a **LinkedIn score** (0–100), with "scored out of X points" shown so
-  partial input is transparent.
-- A breakdown table with score bars and a one-line reason per area.
-- Strengths, prioritised top fixes, resume line rewrites (with copy buttons), LinkedIn headline
-  options and an About rewrite.
-- Missing skills for the target role, and a confidence note.
+**🔗 Live:** https://career-os-nu-kohl.vercel.app/
 
-A second tab, **Job match**, compares one job description with your profile: a match score, the
-skills the job names that you already show, the ones you don't, and the gaps to close first.
+[demo video]
 
-Scores are **computed in code**, not by the model: the model only supplies per-area scores, and
-`lib/scoring.ts` clamps them and does the arithmetic.
+### What it does
+
+- **Career report:** three agents run in parallel → one readiness dashboard
+- **Profile review:** resume + LinkedIn scores with line-by-line rewrites
+- **Job match:** fit score, matched/missing skills, gaps to close
+- **Interview coach · Roadmap · Shortlister · Tailor:** practice, a 4-week plan, real job search, tailored resume + cover letter
+- **Progress:** score history, application tracker, auto-written LinkedIn post
+
+### Why it's built this way
+
+- **Scores computed in code, not by the LLM**, so they're explainable and stable
+- **Every model reply validated with Zod**, retried once on bad output
+- **Consistency-tested:** same profile 3× → 1–7 point spread
+- **Pluggable agents:** a new tool = one new folder
 
 ---
 
