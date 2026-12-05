@@ -237,8 +237,8 @@ function RoadmapView({ result }: { result: RoadmapResult }) {
       <ListCard title="Are you ready? Check yourself" items={result.readinessChecks} />
 
       <p className="text-xs text-slate-500">
-        This plan is an AI-assisted suggestion. CareerOS does not recommend specific courses or
-        websites, so choose resources you trust.
+        This plan is a suggestion, not a guarantee. We don&apos;t link to specific courses, so pick
+        free or paid resources you trust.
       </p>
 
       <PlanEmailOptIn
